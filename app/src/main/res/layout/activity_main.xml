@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/edtNotas"
+            android:hint="Escribe las notas aquí..."
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnPlayTexto"
+            android:text="▶ Reproducir texto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnRecord"
+            android:text="🎙 Grabar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:text="▶ Reproducir grabación"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Teclas -->
+        <GridLayout
+            android:columnCount="4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button android:text="Do" android:onClick="onKeyClick"/>
+            <Button android:text="Do#" android:onClick="onKeyClick"/>
+            <Button android:text="Re" android:onClick="onKeyClick"/>
+            <Button android:text="Re#" android:onClick="onKeyClick"/>
+            <Button android:text="Mi" android:onClick="onKeyClick"/>
+            <Button android:text="Fa" android:onClick="onKeyClick"/>
+            <Button android:text="Fa#" android:onClick="onKeyClick"/>
+            <Button android:text="Sol" android:onClick="onKeyClick"/>
+            <Button android:text="Sol#" android:onClick="onKeyClick"/>
+            <Button android:text="La" android:onClick="onKeyClick"/>
+            <Button android:text="La#" android:onClick="onKeyClick"/>
+            <Button android:text="Si" android:onClick="onKeyClick"/>
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>
